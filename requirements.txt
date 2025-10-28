@@ -1,0 +1,4 @@
+triton>=2.2.0
+torch>=2.3.0
+pytest
+numpy
